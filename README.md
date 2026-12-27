@@ -1,7 +1,7 @@
 # ZeroBin — Zero-Knowledge Pastebin
 
-- **Live Demo (Vercel):** [https://your-app.vercel.app](https://your-app.vercel.app) *(replace with deployed URL)*
-- **Backend API (Render):** [https://your-api.onrender.com/api/health](https://your-api.onrender.com/api/health) *(replace with deployed URL)*
+- **Live Demo (Vercel):** [https://zero-knowledge-pastebin-omega.vercel.app](https://zero-knowledge-pastebin-omega.vercel.app)
+- **Backend API (Render):** [https://zerobin-api.onrender.com/api/health](https://zerobin-api.onrender.com/api/health)
 
 ZeroBin is a zero-knowledge, end-to-end encrypted pastebin built with the MERN stack. All encryption and decryption run strictly inside the browser using the native **Web Crypto API (`crypto.subtle`)**, so the server and MongoDB database never see plaintext, encryption keys, or passwords—only opaque ciphertext and metadata.
 
