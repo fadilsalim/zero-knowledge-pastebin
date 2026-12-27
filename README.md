@@ -3,6 +3,8 @@
 - **Live Demo (Vercel):** [https://zero-knowledge-pastebin-omega.vercel.app](https://zero-knowledge-pastebin-omega.vercel.app)
 - **Backend API (Render):** [https://zerobin-api.onrender.com/api/health](https://zerobin-api.onrender.com/api/health)
 
+> **Note:** The backend runs on Render's free tier and spins down after 15 minutes of inactivity. The first request may take 30–50 seconds to wake up.
+
 ZeroBin is a zero-knowledge, end-to-end encrypted pastebin built with the MERN stack. All encryption and decryption run strictly inside the browser using the native **Web Crypto API (`crypto.subtle`)**, so the server and MongoDB database never see plaintext, encryption keys, or passwords—only opaque ciphertext and metadata.
 
 ---
